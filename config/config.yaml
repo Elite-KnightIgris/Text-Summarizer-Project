@@ -1,0 +1,9 @@
+
+artifacts_root: artifacts #all my generation will be here
+
+
+data_ingestion:
+  root_dir: artifacts/data_ingestion  #it will create a directory of the data.
+  source_URL: https://github.com/Elite-KnightIgris/Data_sets/raw/refs/heads/main/summarizer-data.zip #A path from where import our data
+  local_data_file: artifacts/data_ingestion/data.zip # it will be a file where aur data reside or store. 
+  unzip_dir: artifacts/data_ingestion #it will create a unzip directory of the data.
